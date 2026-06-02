@@ -1,8 +1,8 @@
-"""Inicijalna baza
+"""Inicijalna MySQL migracija
 
-Revision ID: 6560c61d34aa
+Revision ID: 24a06bfd1bb9
 Revises: 
-Create Date: 2026-05-14 15:40:16.837599
+Create Date: 2026-05-21 14:15:32.236967
 
 """
 from alembic import op
@@ -10,7 +10,7 @@ import sqlalchemy as sa
 
 
 # revision identifiers, used by Alembic.
-revision = '6560c61d34aa'
+revision = '24a06bfd1bb9'
 down_revision = None
 branch_labels = None
 depends_on = None

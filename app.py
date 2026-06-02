@@ -8,7 +8,7 @@ app = Flask(__name__)
 CORS(app)
 
 # Konfiguracija baze
-app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///klub.db'
+app.config['SQLALCHEMY_DATABASE_URI'] = 'mysql+pymysql://root:@localhost/plivacki_klub'
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 
 # Spajanje baze iz models.py s našom aplikacijom
